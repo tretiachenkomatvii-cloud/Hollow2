@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мої товари — Holow Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔝 Шапка -->
+  <header class="site-header">
+    <div class="logo">
+      <h1>Holow</h1>
+    </div>
+    <nav class="navigation">
+      <ul>
+        <li><a href="hollow-knight.html">Hollow Knight</a></li>
+        <li><a href="minecraft.html">Minecraft</a></li>
+        <li><a href="products.html">My Products</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🔘 Чекбокси -->
+  <input type="checkbox" id="modal-toggle-dubloons" hidden>
+  <input type="checkbox" id="modal-toggle-coins" hidden>
+  <input type="checkbox" id="modal-toggle-warning-dubloons" hidden>
+  <input type="checkbox" id="modal-toggle-warning-coins" hidden>
+
+  <!-- 🛍️ Товари -->
+  <section id="products">
+    <label for="modal-toggle-dubloons" class="product-link">Дублони на сервері OrigonPro</label><br>
+    <label for="modal-toggle-coins" class="product-link">Монетки на сервері FunTime</label>
+  </section>
+
+  <!-- 💬 Модалка: Дублони -->
+  <div class="modal">
+    <div class="modal-box">
+      <label for="modal-toggle-dubloons" class="close">×</label>
+      <h2>Дублони на сервері OrigonPro</h2>
+      <p>1 грн = 100 дублонів</p>
+      <div class="input-row">
+        <input type="number" placeholder="Кількість дублонів">
+        <input type="text" placeholder="Гривень до сплати" readonly>
+      </div>
+      <label for="modal-toggle-warning-dubloons" class="buy-button">Купити</label>
+    </div>
+  </div>
+
+  <!-- 💬 Модалка: Монетки -->
+  <div class="modal second">
+    <div class="modal-box">
+      <label for="modal-toggle-coins" class="close">×</label>
+      <h2>Монетки на сервері FunTime</h2>
+      <p>1 грн = 11 000 монеток</p>
+      <div class="input-row">
+        <input type="number" placeholder="Кількість монеток">
+        <input type="text" placeholder="Гривень до сплати" readonly>
+      </div>
+      <label for="modal-toggle-warning-coins" class="buy-button">Купити</label>
+    </div>
+  </div>
+
+  <!-- 💬 Модалка-попередження: Дублони -->
+  <div class="modal warning">
+    <div class="modal-box">
+      <label for="modal-toggle-warning-dubloons" class="close">×</label>
+      <h2>А небагато чи ти хочеш?</h2>
+    </div>
+  </div>
+
+  <!-- 💬 Модалка-попередження: Монетки -->
+  <div class="modal warning">
+    <div class="modal-box">
+      <label for="modal-toggle-warning-coins" class="close">×</label>
+      <h2>А небагато чи ти хочеш?</h2>
+    </div>
+  </div>
+
+  <!-- 🔙 Назад -->
+  <section style="margin-top: 30px; margin-left:20px;">
+    <a href="index.html" class="back-button">← Back to Home</a>
+  </section>
+
+</body>
+</html>
